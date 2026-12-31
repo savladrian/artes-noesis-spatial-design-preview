@@ -7,7 +7,9 @@ Geometric studies, architecture and product design with explicit spatial structu
 ## Taxonomy map
 
 ```mermaid
+%%{init: {"themeCSS":""}}%%
 flowchart TD
+  subgraph BlackCanvas[" "]
   P["Spinekraft · Spatial Design"]
   P --> F0["Geometric Studies"]
   P --> F1["Architecture"]
@@ -27,6 +29,8 @@ flowchart TD
   classDef result fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
   classDef system fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
   linkStyle default stroke:#00FECC,stroke-width:2px;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 The branches show creative families. The two leaves illustrate variants of the first family, not the complete catalog.
@@ -34,7 +38,9 @@ The branches show creative families. The two leaves illustrate variants of the f
 ## How the planned workflow is organized
 
 ```mermaid
+%%{init: {"themeCSS":""}}%%
 flowchart LR
+  subgraph BlackCanvas[" "]
   A[Project] --> B[Family & variant]
   B --> C[View & style]
   R[Optional reference image] --> D[Reference roles]
@@ -52,6 +58,8 @@ flowchart LR
   classDef result fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
   classDef system fill:#151515,stroke:#00FECC,color:#00FECC,stroke-width:2px;
   linkStyle default stroke:#00FECC,stroke-width:2px;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 - **Text-to-image:** describe the creative intent and choose a family, variant, view and style.
